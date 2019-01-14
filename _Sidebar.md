@@ -5,3 +5,4 @@
 [Instructions for hosting your own Bastion](https://github.com/AlphaKretin/bastion-bot/wiki/Instructions-for-hosting-your-own-Bastion)
 ### Other
 [Patrons](https://github.com/AlphaKretin/bastion-bot/wiki/Patrons)
+[Support me on Patreon!](https://www.patreon.com/alphakretinbots)
