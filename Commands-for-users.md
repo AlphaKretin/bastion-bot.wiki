@@ -7,3 +7,5 @@
 ## Name matches
 
 ## Text search
+
+## Setcode and counter lookup
