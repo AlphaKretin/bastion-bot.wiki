@@ -1,4 +1,4 @@
-[Home](https://github.com/AlphaKretin/bastion-bot/wiki)
+### [Home](https://github.com/AlphaKretin/bastion-bot/wiki)
 ### Documentation
 - [Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
 - [Commands for server Admins](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-admins)
