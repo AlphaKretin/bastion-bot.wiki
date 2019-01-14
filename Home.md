@@ -10,7 +10,9 @@ Currently undergoing rework, documentation is WIP.
 
 ## Documentation
 
-Coming soon.
+[Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
+[Commands for server Admins](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-admins)
+[Instructions for hosting your own Bastion](https://github.com/AlphaKretin/bastion-bot/wiki/Instructions-for-hosting-your-own-Bastion)
 
 ## Special Thanks
 
