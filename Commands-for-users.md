@@ -2,6 +2,8 @@
 
 ## Card search
 
+## Partial search
+
 ## Random card
 
 ## Name matches
