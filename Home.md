@@ -23,6 +23,7 @@ Search cards by putting their name or ID between `{}` for embed style, `<>` for 
 Thank you to my very generous high-tier Patrons.
 
 -   Nemo "冴月麟" Ma
+-   YGOInsider
 
 Thank you to the following users for their work on Bastion:
 
