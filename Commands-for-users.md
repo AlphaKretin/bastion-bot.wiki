@@ -23,6 +23,11 @@ These commands use a __filter system__. After the main argument, put a "|", then
 ### .rulings
 ### .yugi
 
+## Misc
+### .trivia
+### .deck
+### .ping
+
 ## Bastion help
 ### .help
 ### .commands
