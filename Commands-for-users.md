@@ -51,11 +51,16 @@ This displays the card profile of a single random card that matches the filter. 
 ### .link
 ### .rulings
 ### .yugi
-
+Usage: `.yugi query`
+This searches the [Yugipedia](https://yugipedia.com/wiki/Yugipedia) Yu-Gi-Oh! wiki for 
+a page, using their search engine, and returns the link. Note that this is not limited to card pages, and also follows redirects.
 ## Misc
 ### .trivia
 ### .deck
 ### .ping
+Usage: `.ping`
+
+This returns a simple message, to confirm the bot is online, as well as a measure of its latency.
 
 ## Bastion help
 ### .help
