@@ -68,7 +68,7 @@ This searches the [Yugipedia](https://yugipedia.com/wiki/Yugipedia) Yu-Gi-Oh! wi
 a page, using their search engine, and returns the link. Note that this is not limited to card pages, and also follows redirects.
 ## Misc
 ### .trivia
-Usage: `trivia options`
+Usage: `.trivia options`
 
 This plays a game where Bastion displays a card image, and users have to provide its name within the time limit. The `options` can consist of various things, in any order:
  - Include a language code to play the game in that language
