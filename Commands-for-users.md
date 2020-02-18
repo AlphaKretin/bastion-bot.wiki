@@ -31,7 +31,7 @@ Usage: `.effect cardSearch`
 This displays only the card's effect text, without other stats.
 
 ## Finding cards
-These commands use a __filter system__. A filter consists of a number of options such as "type:spell" or "attribute:dark", separated by spaces. You can combine multiple options with "+" for AND, "/" for OR and "!" for NOT. For example `.search destroy|type:synchro+tuner/xyz+!pendulum attribute:dark` will match Synchro Tuner monsters, or non-Pendulum Xyz monsters, that are DARK, with "destroy" in the text. For more details, see `ygo-data` documentation (yet to be written). When a command's usage notes say `filter`, that refers to this.
+These commands use a __filter system__. A filter consists of a number of options such as "type:spell" or "attribute:dark", separated by spaces. You can combine multiple options with "+" for AND, "/" for OR and "!" for NOT. For example `.search destroy|type:synchro+tuner/xyz+!pendulum attribute:dark` will match Synchro Tuner monsters, or non-Pendulum Xyz monsters, that are DARK, with "destroy" in the text. For more details, see `ygo-data` documentation [here](https://github.com/AlphaKretin/ygo-data/wiki/Filter-system). When a command's usage notes say `filter`, that refers to this.
 
 ### .randcard
 Usage: `.randcard filter`
