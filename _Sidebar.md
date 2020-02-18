@@ -2,7 +2,7 @@
 ### Documentation
 - [Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
 - [Commands for YGOPro scripters](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-YGOPro-scripters)
-- [Commands for server Admins](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-admins)
+- [Commands for server mods](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-mods)
 - [Instructions for hosting your own Bastion](https://github.com/AlphaKretin/bastion-bot/wiki/Instructions-for-hosting-your-own-Bastion)
 ### Other
 - [Patrons](https://github.com/AlphaKretin/bastion-bot/wiki/Patrons)
