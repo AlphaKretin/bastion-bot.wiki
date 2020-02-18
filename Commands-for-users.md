@@ -1,6 +1,6 @@
 # Commands for users
 
-Bastion's prefix, the character at the start of commands that makes sure it doesn't try to respond to normal messages, is configurable by server admins. This readme assumes the default of `.`. Any command that outputs a Discord Rich Embed has a plain text option for the convenience of mobile users, available by placing `.m` after the command, for example `.stats.m cardSearch`.
+Bastion's prefix, the character at the start of commands that makes sure it doesn't try to respond to normal messages, is configurable by server mods. This readme assumes the default of `.`. Any command that outputs a Discord Rich Embed has a plain text option for the convenience of mobile users, available by placing `.m` after the command, for example `.stats.m cardSearch`.
 
 Many commands support __language selection__. Where relevant, the format is `cardName,inputLanguage,outputLanguage`. For example, "Pot of Greed,en,ja" will search for an English card name close to "Pot of Greed", then return the details in Japanese. You can also use a card's ID instead of the name. When a command's usage notes say `cardSearch`, that refers to this.
 
@@ -20,7 +20,6 @@ This displays the card profile with inline text, using markdown bold and underli
 Usage: `.id cardSearch`
 
 This simply displays the card's name and ID. This is mostly useful for YGOPro-related purposes but is listed as a general-purpose command just in case.
-
 ### stats
 Usage: `.stats cardSearch`
 
@@ -29,7 +28,10 @@ This displays the card's stats, i.e. the profile without the card text.
 Usage: `.effect cardSearch`
 
 This displays only the card's effect text, without other stats.
+### top
+Usage: `.top lang`
 
+This displays the most popular cards that have been searched for, up to the top 15. Include a language code to see the card names in that language. Bastion also tracks more detailed metrics that may be publicly accessible in the future.
 ## Finding cards
 These commands use a __filter system__. A filter consists of a number of options such as "type:spell" or "attribute:dark", separated by spaces. You can combine multiple options with "+" for AND, "/" for OR and "!" for NOT. For example `.search destroy|type:synchro+tuner/xyz+!pendulum attribute:dark` will match Synchro Tuner monsters, or non-Pendulum Xyz monsters, that are DARK, with "destroy" in the text. For more details, see `ygo-data` documentation [here](https://github.com/AlphaKretin/ygo-data/wiki/Filter-system). When a command's usage notes say `filter`, that refers to this.
 
