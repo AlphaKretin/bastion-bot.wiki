@@ -17,14 +17,30 @@ This command works the same way as `.function`, but it instead displays YGOPro f
 ### .desc
 Usage `.d#`
 
-This command displays the description for a function, constant or parameter in the list of results from a search. This command is recognised when a message is edited so you can view multiple results without clutter.
+This command displays the description for a function, constant or parameter by its number in the list of results from a search (from 1-10). This command is recognised when a message is edited so you can view multiple results without clutter.
 ### .page
 Usage: `.p#`
 
 This command changes the page of search results for functions, constants and parameters to the given number. This command is recognised when a message is edited so you can view multiple results without clutter.
 ## Misc
 ### .script
+Usage: `.script cardSearch`
+
+This card searches for the `.lua` script file for the specified card on various GitHub repositories, and if it finds it, displays a link both to its GitHub page with syntax highlighting and easy access to modify it, and directly to the raw text file for easy copy/pasting. If there's room, it also displays the script inline in the message.
+
 ### .set
+Usage: `.set code/name`
+
+This card searches for a YGOPro setcode, denoting archetype, by name or hexadecimal code (including the prefix `0x`), and returns both.
 ### .counter
+Usage: `.counter code/name`
+
+This card searches for a YGOPro counter code by name or hexadecimal code (including the prefix `0x`), and returns both.
 ### .strings
+Usage `.strings cardSearch`
+
+This displays the database strings associated with the given card in YGOPro, often used for descriptions of effects and other text that needs to be displayed during a duel.
 ### .dbfind
+Usage `.dbfind cardSearch`
+
+This displays which database within Bastion the data for a card is being read from. This can both help diagnose Bastion issues and find database entries within YGOPro to edit.
