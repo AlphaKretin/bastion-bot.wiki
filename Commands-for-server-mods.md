@@ -1,7 +1,7 @@
 # Commands for server mods
 These commands are usable by users with the "Manage Messages" permission in the current channel. A more sophisticated permission system that lets server admins designate moderator roles is a future feature.
 ## Configuration
-`.config option value`
+Usage: `.config option value`
 
 This sets various options Bastion will respect on a server-by-server basis. The name of the option comes from the below table, and the value should fit the listed constraints. Giving an invalid value will reset that option to the global default.
 
@@ -21,3 +21,8 @@ This sets various options Bastion will respect on a server-by-server basis. The 
 | allowCustom    | When true, will allow custom cards to be searched for                                               | "true" or "false"                                                         | false   |
 
 *If the number of seconds is 1000 or greater, it is assumed to be milliseconds and divided by 1000
+
+## Trivia lock
+Usage: `.tlock`
+
+This command will toggle whether the Trivia game can be played in the current channel. The option to disable this is provided due to the potentially spammy nature of the game.
