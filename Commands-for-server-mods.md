@@ -1,3 +1,3 @@
-# Commands for server admins
+# Commands for server mods
 
 ## Configuration
