@@ -7,19 +7,14 @@ Many commands support __language selection__. Where relevant, the format is `car
 ## Card search
 All 3 of these commands search for a card, and display a profile with detailed information about them, including their name and effect, the type of card, any monster stats, the card's ID in YGOPro (which is also usually their passcode), and its banlist status in each region (including stating in which regions its legal at all).
 ### Embed view
-Usage: `{cardSearch}`
-
-This displays the card profile in a Discord Rich Embed, with the card name as the title, card text as a separate field with a proper heading, the ID in the footer, and the card image as a thumbnail. This is considered the preferred option. For cards with multiple artworks, the image displayed for a search by name is the default one, corresponding to the ID which is its official passcode. You can choose which artwork appears by searching by ID. 
-
-### Mobile view
 Usage: `<cardSearch>`
 
-This displays the card profile with inline text, using markdown bold and underline for headings and the like. The card image is uploaded to Discord immediately before the profile is posted, so it appears above. This option allows a user to highlight and copy any part of the text, which is not very well supported on some of the Discord mobile apps. For cards with multiple artworks, a collage of all artworks is displayed. Note that this can take some time and will result in a slow response. 
+This displays the card profile in a Discord Rich Embed, with the card name as the title, card text as a separate field with a proper heading, the ID in the footer, and the card image as a thumbnail. This is considered the preferred option. For cards with multiple artworks, the image displayed for a search by name is the default one, corresponding to the ID which is its official passcode. You can choose which artwork appears by searching by ID. If you wish to see a collage, use the mobile view.
 
-### Mobile view without image
-Usage: `[cardSearch]`
+### Mobile view
+Usage: `{cardSearch}`
 
-This displays the card profile in the same way as the mobile view but does not post an image. This option exists to reduce chat clutter and increase response speed.
+This displays the card profile with inline text, using markdown bold and underline for headings and the like. This option allows a user to highlight and copy any part of the text, which is not very well supported on some of the Discord mobile apps. The card image is not usually displayed, but for cards with multiple artworks, a collage of all artworks is uploaded to Discord immediately before the message with the card profile. Note that this can take some time and will result in a slow response.
 
 ### id
 Usage: `.id cardSearch`
@@ -43,25 +38,56 @@ Usage: `.randcard filter`
 
 This displays the card profile of a single random card that matches the filter. With no filter, it will display any random card.
 ### .matches
-### .search
-### .md
-### .mp
+Usage `.matches query|filter`
 
+This displays cards with a name similar to the query, and that match the filter. You can add a language code to the filter to search in that language (e.g. `.matches マジシャン|ja attribute:闇`). Results are paginated in groups of 10. Pages can be navigated with reaction buttons or the below commands.
+### .search
+Usage: `.search query|filter`
+
+This command works the same way as `.matches`, except it finds cards that exactly match the query in either the name and/or the card text.
+### .md
+Usage: `.md#`
+
+Short for "match description", this displays the profile for the card in the list of results for the given number (from 1-10).
+### .mp
+Usage: `.mp#`
+
+Short for "match page", this changes the page of search results to the given number.
 ## Reference
 ### .link
+Usage: `.link name`
+
+This command displays a variety of useful links and images. If no name is provided, it will show the list of possible names. Note that spaces and casing are ignored, so for example a link called `summonnegat` can be found with `.link Summon Negation`.
 ### .rulings
+Usage: `.rulings cardSearch`
+
+This command returns a link to the official Yu-Gi-Oh! OCG Rulings Database page for the given card.
 ### .yugi
 Usage: `.yugi query`
 This searches the [Yugipedia](https://yugipedia.com/wiki/Yugipedia) Yu-Gi-Oh! wiki for 
 a page, using their search engine, and returns the link. Note that this is not limited to card pages, and also follows redirects.
 ## Misc
 ### .trivia
+Usage: `trivia options`
+
+This plays a game where Bastion displays a card image, and users have to provide its name within the time limit. The `options` can consist of various things, in any order:
+ - Include a language code to play the game in that language
+ - Include a number to play "best of" that many rounds, only counting rounds where a player answered.
+ - Include the word `hard` to have Bastion crop the image to a quarter.
 ### .deck
+Usage: `.deck` in a message that uploads a YGOPro deck `.ydk` file.
+
+This parses the uploaded deck and sends a direct message with the contents to the user.
 ### .ping
 Usage: `.ping`
 
 This returns a simple message, to confirm the bot is online, as well as a measure of its latency.
-
 ## Bastion help
 ### .help
+Usage: `.help command`
+
+This provides a short blurb and usage notes on the given command. If no command is given, it shows a general-purpose help message.
 ### .commands
+Usage: `.commands`
+
+This sends a direct message to the user with a list of every command Bastion has that they can currently use, with a short description. Note that this may require multiple messages.
