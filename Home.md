@@ -12,10 +12,10 @@
 
 ## Documentation
 
-Search cards by putting their name or ID between `{}` for embed style, `<>` for mobile view or `[]` for mobile view without images. For more detail, see "Commands for users".
+Search cards by putting their name or ID between `<>` for embed style, or `{}` for mobile view. For more detail, see "Commands for users".
 
 -   [Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
--   [Commands for server Admins](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-admins)
+-   [Commands for server mods](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-mods)
 -   [Instructions for hosting your own Bastion](https://github.com/AlphaKretin/bastion-bot/wiki/Instructions-for-hosting-your-own-Bastion)
 
 ## Special Thanks
