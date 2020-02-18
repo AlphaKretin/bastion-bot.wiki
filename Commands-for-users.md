@@ -74,6 +74,8 @@ This plays a game where Bastion displays a card image, and users have to provide
  - Include a language code to play the game in that language
  - Include a number to play "best of" that many rounds, only counting rounds where a player answered.
  - Include the word `hard` to have Bastion crop the image to a quarter.
+
+Use the command `.tq` to quit the game or `.tskip` to skip a round.
 ### .deck
 Usage: `.deck` in a message that uploads a YGOPro deck `.ydk` file.
 
