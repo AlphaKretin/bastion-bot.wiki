@@ -48,11 +48,11 @@ This command works the same way as `.matches`, except it finds cards that exactl
 ### .md
 Usage: `.md#`
 
-Short for "match description", this displays the profile for the card in the list of results for the given number (from 1-10).
+Short for "match description", this displays the profile for the card in the list of results for the given number (from 1-10). This command is recognised when a message is edited so you can view multiple results without clutter.
 ### .mp
 Usage: `.mp#`
 
-Short for "match page", this changes the page of search results to the given number.
+Short for "match page", this changes the page of search results to the given number. This command is recognised when a message is edited so you can view multiple results without clutter.
 ## Reference
 ### .link
 Usage: `.link name`
