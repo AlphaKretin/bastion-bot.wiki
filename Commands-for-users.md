@@ -1,5 +1,3 @@
-# Commands for users
-
 Bastion's prefix, the character at the start of commands that makes sure it doesn't try to respond to normal messages, is configurable by server mods. This readme assumes the default of `.`. Any command that outputs a Discord Rich Embed has a plain text option for the convenience of mobile users, available by placing `.m` after the command, for example `.stats.m cardSearch`.
 
 Bastion can **clean up** command outputs. After the response to a command has been posted and Bastion has finished working with it (e.g. adding Reaction buttons), you can delete the original command and Bastion will delete its response. This allows non-moderators to clean up after themselves.
