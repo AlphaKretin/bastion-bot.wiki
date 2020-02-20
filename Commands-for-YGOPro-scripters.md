@@ -1,4 +1,3 @@
-# Commands for YGOPro scripters
 Any user can use these commands, but their intent is to be useful for people scripting cards for YGOPro simulators.
 ## YGOPro documentation
 ### .function
