@@ -15,6 +15,7 @@
 Search cards by putting their name or ID between `<>` for embed style, or `{}` for mobile view. For more detail, see "Commands for users".
 
 -   [Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
+-   [Commands for YGOPro scripters](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-YGOPro-scripters)
 -   [Commands for server mods](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-mods)
 
 ## Special Thanks
