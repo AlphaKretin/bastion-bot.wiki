@@ -7,7 +7,7 @@ Bastion can **clean up** command outputs. After the response to a command has be
 Many commands support __language selection__. Where relevant, the format is `cardName,inputLanguage,outputLanguage`. For example, "Pot of Greed,en,ja" will search for an English card name close to "Pot of Greed", then return the details in Japanese. You can also use a card's ID instead of the name. When a command's usage notes say `cardSearch`, that refers to this.
 
 ## Card search
-All 3 of these commands search for a card, and display a profile with detailed information about them, including their name and effect, the type of card, any monster stats, the card's ID in YGOPro (which is also usually their passcode), and its banlist status in each region (including stating in which regions its legal at all).
+The next two commands search for a card, and display a profile with detailed information about them, including their name and effect, the type of card, any monster stats, the card's ID in YGOPro (which is also usually their passcode), and its banlist status in each region (including stating in which regions its legal at all).
 ### Embed view
 Usage: `<cardSearch>`
 
