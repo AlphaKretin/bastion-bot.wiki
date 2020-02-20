@@ -83,7 +83,7 @@ This plays a game where Bastion displays a card image, and users have to provide
  - Include the word `hard` to have Bastion crop the image to a quarter
  - Include a filter to have Bastion only play with cards that fit that filter
 
-Use the command `.tq` to quit the game or `.tskip` to skip a round.
+Use the command `.tq` to quit the game or `.tskip` to skip a round. **Note** that trivia needs to be specifically enabled in a channel to use it! Ask a moderator to use `.tlock` in an appropriate channel.
 ### .deck
 Usage: `.deck` in a message that uploads a YGOPro deck `.ydk` file.
 
