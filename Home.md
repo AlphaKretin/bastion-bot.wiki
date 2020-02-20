@@ -16,7 +16,6 @@ Search cards by putting their name or ID between `<>` for embed style, or `{}` f
 
 -   [Commands for users](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-users)
 -   [Commands for server mods](https://github.com/AlphaKretin/bastion-bot/wiki/Commands-for-server-mods)
--   [Instructions for hosting your own Bastion](https://github.com/AlphaKretin/bastion-bot/wiki/Instructions-for-hosting-your-own-Bastion)
 
 ## Special Thanks
 
