@@ -15,7 +15,7 @@ This sets various options Bastion will respect on a server-by-server basis. The 
 | triviaLimit    | The length of a round of Trivia                                                                     | A number of seconds* more than the `triviaHint`                           | 30      |
 | triviaMax      | The maximum number of rounds for a game of Trivia                                                   | A number                                                                  | 20      |
 | mobileView     | When true, displays all commands in mobile mode, without Discord Rich Embeds                        | "true" or "false"                                                         | false   |
-| suppressEmotes | When true, will note display emotes for Type, Attribute etc. in card profiles                       | "true" or "false"                                                         | false   |
+| suppressEmotes | When true, will not display emotes for Type, Attribute etc. in card profiles                       | "true" or "false"                                                         | false   |
 | allowAnime     | When true, will allow YGOPro Percy anime cards to be searched for                                   | "true" or "false"                                                         | false   |
 | allowCustom    | When true, will allow custom cards to be searched for                                               | "true" or "false"                                                         | false   |
 
