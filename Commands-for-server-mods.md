@@ -24,4 +24,4 @@ This sets various options Bastion will respect on a server-by-server basis. The 
 ## Trivia lock
 Usage: `.tlock`
 
-This command will toggle whether the Trivia game can be played in the current channel. The option to disable this is provided due to the potentially spammy nature of the game.
+This command will toggle whether the Trivia game can be played in the current channel. By default, it is off, so this command needs to be used before users can play trivia. This option is provided due to the potentially spammy nature of the game.
