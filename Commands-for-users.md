@@ -20,6 +20,9 @@ This displays the card profile with inline text, using markdown bold and underli
 Usage: `.id cardSearch`
 
 This simply displays the card's name and ID. This is mostly useful for YGOPro-related purposes but is listed as a general-purpose command just in case.
+
+Slash Command successor: [`/id`](https://github.com/DawnbrandBots/bastion-bot/blob/master/docs/commands/id.md)
+
 ### stats
 Usage: `.stats cardSearch`
 
@@ -94,15 +97,24 @@ Use the command `.tq` to quit the game or `.tskip` to skip a round. **Note** tha
 Usage: `.deck` in a message that uploads a YGOPro deck `.ydk` file.
 
 This parses the uploaded deck and sends a direct message with the contents to the user.
+
+Slash Command successor: [`/deck`](https://github.com/DawnbrandBots/bastion-bot/blob/master/docs/commands/deck.md)
+
 ### .ping
 Usage: `.ping`
 
 This returns a simple message, to confirm the bot is online, as well as a measure of its latency.
+
+Slash Command successor: `/ping`
+
 ## Bastion help
 ### .help
 Usage: `.help command`
 
 This provides a short blurb and usage notes on the given command. If no command is given, it shows a general-purpose help message.
+
+Slash Command successor: `/help`
+
 ### .commands
 Usage: `.commands`
 
