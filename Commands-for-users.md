@@ -61,18 +61,24 @@ Usage: `.mp#`
 
 Short for "match page", this changes the page of search results to the given number. This command is recognised when a message is edited so you can view multiple results without clutter.
 ## Reference
-### .link
-Usage: `.link name`
+### ~~.link~~
+~~Usage: `.link name`~~
 
-This command displays a variety of useful links and images. If no name is provided, it will show the list of possible names. Note that spaces and casing are ignored, so for example a link called `summonnegat` can be found with `.link Summon Negation`.
+~~This command displays a variety of useful links and images. If no name is provided, it will show the list of possible names. Note that spaces and casing are ignored, so for example a link called `summonnegat` can be found with `.link Summon Negation`.~~
+
+Replaced by Slash Command [`/link`](https://github.com/DawnbrandBots/bastion-bot/blob/master/docs/commands/link.md)
+
 ### .rulings
 Usage: `.rulings cardSearch`
 
 This command returns a link to the official Yu-Gi-Oh! OCG Rulings Database page for the given card.
-### .yugi
-Usage: `.yugi query`
-This searches the [Yugipedia](https://yugipedia.com/wiki/Yugipedia) Yu-Gi-Oh! wiki for 
-a page, using their search engine, and returns the link. Note that this is not limited to card pages, and also follows redirects.
+### ~~.yugi~~
+~~Usage: `.yugi query`~~
+~~This searches the [Yugipedia](https://yugipedia.com/wiki/Yugipedia) Yu-Gi-Oh! wiki for 
+a page, using their search engine, and returns the link. Note that this is not limited to card pages, and also follows redirects.~~
+
+Replaced by Slash Command [`/yugipedia`](https://github.com/DawnbrandBots/bastion-bot/blob/master/docs/commands/yugipedia.md)
+
 ## Misc
 ### .trivia
 Usage: `.trivia options`
