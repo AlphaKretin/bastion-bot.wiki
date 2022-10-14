@@ -47,6 +47,9 @@ These commands use a __filter system__. A filter consists of a number of options
 Usage: `.randcard filter`
 
 This displays the card profile of a single random card that matches the filter. With no filter, it will display any random card.
+
+Slash Command successor: [`/random`](https://github.com/DawnbrandBots/bastion-bot/blob/master/docs/commands/random.md)
+
 ### .matches
 Usage `.matches query|filter`
 
